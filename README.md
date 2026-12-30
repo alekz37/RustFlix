@@ -47,4 +47,4 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build_installer.ps1
 
 Licensed under the [MIT License](LICENSE).
 
-Based on and inspired by [FastFlix](https://github.com/cdgriffith/FastFlix) — Copyright (c) 2019-2025 Chris Griffith (MIT License).
+Based on and inspired by [FastFlix](https://github.com/cdgriffith/FastFlix) — Copyright (c) 2019-2025 Chris Griffith (MIT License)
